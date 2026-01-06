@@ -1,0 +1,25 @@
+    body {
+        background: radial-gradient(circle at top left, #0f172a, #0b1b35, #173e97);
+        color: white;
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+    .logo {
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    button {
+        background-color: #1e293b;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+        background-color: #1e4399;
+    }
